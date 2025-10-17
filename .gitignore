@@ -1,0 +1,6 @@
+.env
+
+#Node module
+node_modules/
+build/
+.next/
